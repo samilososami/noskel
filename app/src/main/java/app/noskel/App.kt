@@ -128,10 +128,12 @@ class AppModel(private val app: Application) : AndroidViewModel(app) {
         loading = viewModelScope.launch {
             brain = Brain.Loading(0f)
             if (reload) engine.unload()
+            if (!anyway && prefs.loading == model.id) { brain = Brain.Failed("crashed"); return@launch }
             // Android can free some memory by closing other apps, but asking for much more makes the phone unusable.
             if (!anyway && model.memory > Device.freeRam(app) + Device.ram(app) * .15) { brain = Brain.Failed("low"); return@launch }
+            prefs.loading = model.id
             val reason = engine.load(model, prefs.context) { brain = Brain.Loading(it) }
-            if (reason != null) { brain = Brain.Failed(reason); return@launch }
+            if (reason != null) { prefs.loading = null; brain = Brain.Failed(reason); return@launch }
             if (model.speed == 0f) {
                 val speed = engine.bench().second
                 installed = prefs.installed.map { if (it.id == model.id) it.copy(speed = speed) else it }
@@ -144,6 +146,8 @@ class AppModel(private val app: Application) : AndroidViewModel(app) {
                 }
             }
             brain = Brain.Ready(engine.sees(), engine.thinks())
+            // Only now: a new model does its first real work while its speed is measured.
+            prefs.loading = null
         }
     }
 

@@ -152,7 +152,7 @@ private fun Trouble(app: AppModel, reason: String) = Column(Modifier.fillMaxWidt
     T(trouble(reason), style = Small)
     Row(Modifier.padding(top = 10.dp), Arrangement.spacedBy(20.dp)) {
         val style = type(15.sp, 21.sp, 600)
-        if (reason == "low") T(stringResource(R.string.load_anyway), Modifier.clip(CircleShape).clickable { app.problem = null; app.wake(reload = true, anyway = true) }.padding(vertical = 8.dp), style)
+        if (reason == "low" || reason == "crashed") T(stringResource(R.string.load_anyway), Modifier.clip(CircleShape).clickable { app.problem = null; app.wake(reload = true, anyway = true) }.padding(vertical = 8.dp), style)
         else if (reason != "long") T(stringResource(R.string.retry), Modifier.clip(CircleShape).clickable { if (app.messages.isEmpty()) app.wake(reload = true) else app.again() }.padding(vertical = 8.dp), style)
         T(stringResource(R.string.models), Modifier.clip(CircleShape).clickable { app.screen = Screen.MODELS }.padding(vertical = 8.dp), style, Dim)
     }

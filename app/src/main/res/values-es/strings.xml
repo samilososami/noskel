@@ -113,6 +113,7 @@
     <string name="load_failed">El modelo no ha arrancado</string>
     <string name="load_anyway">Cargarlo de todas formas</string>
     <string name="trouble_low">Ahora mismo no hay suficiente memoria libre. Cierra algunas apps y vuelve a intentarlo: cargarlo ahora podría dejar el móvil muy lento.</string>
+    <string name="trouble_crashed">La app se cerró la última vez que cargó este modelo. Puede que pese demasiado para tu móvil o que esté dañado.</string>
     <string name="trouble_memory">El móvil se ha quedado sin memoria para este modelo. Elige uno más pequeño.</string>
     <string name="trouble_long">Ese mensaje es demasiado largo para la memoria del modelo. Acórtalo o elige una memoria más larga en Ajustes.</string>
     <string name="trouble_image">El modelo no ha podido leer esa imagen.</string>

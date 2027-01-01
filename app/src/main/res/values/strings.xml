@@ -114,6 +114,7 @@
     <string name="load_failed">The model didn’t start</string>
     <string name="load_anyway">Load it anyway</string>
     <string name="trouble_low">There isn’t enough free memory right now. Close some apps and try again: loading it now could make the phone very slow.</string>
+    <string name="trouble_crashed">The app closed the last time it loaded this model. It may be too heavy for your phone, or damaged.</string>
     <string name="trouble_memory">The phone ran out of memory for this model. Choose a smaller one.</string>
     <string name="trouble_long">That message is too long for the model’s memory. Shorten it, or choose a longer memory in Settings.</string>
     <string name="trouble_image">The model couldn’t read that image.</string>

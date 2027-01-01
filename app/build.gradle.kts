@@ -18,8 +18,8 @@ android {
         applicationId = "app.noskel"
         minSdk = 29
         targetSdk = 36
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.1.1"
         // Phones are 64-bit ARM. Pass -Pemulator to also build for an x86_64 emulator.
         ndk { abiFilters += if (hasProperty("emulator")) listOf("x86_64") else listOf("arm64-v8a") }
         externalNativeBuild {

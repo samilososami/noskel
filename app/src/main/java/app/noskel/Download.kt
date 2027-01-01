@@ -165,8 +165,11 @@ class DownloadService : Service() {
         fun channel(context: Context) = context.getSystemService(NotificationManager::class.java)
             .createNotificationChannel(NotificationChannel(CHANNEL, context.getString(R.string.channel_downloads), NotificationManager.IMPORTANCE_DEFAULT))
 
-        fun target(context: Context, file: RemoteFile) =
-            File(File(context.filesDir, "models").apply { mkdirs() }, file.repo.substringAfterLast("/") + "--" + file.name.substringAfterLast("/"))
+        /** Its own place for each exact file: two authors can use the same names. Nothing gets here before its hash is checked. */
+        fun target(context: Context, file: RemoteFile): File {
+            val key = MessageDigest.getInstance("SHA-256").digest("${file.repo}\n${file.name}\n${file.sha256}".toByteArray()).take(8).joinToString("") { "%02x".format(it) }
+            return File(File(context.filesDir, "models").apply { mkdirs() }, key + "-" + file.name.substringAfterLast("/"))
+        }
 
         fun start(context: Context, id: String, name: String, free: Boolean, file: RemoteFile, mmproj: RemoteFile?, memory: Long) {
             val files = listOfNotNull(mmproj, file)

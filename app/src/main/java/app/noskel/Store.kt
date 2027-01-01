@@ -74,6 +74,10 @@ class Prefs(context: Context) {
     var current: String?
         get() = p.getString("current", null)
         set(v) = p.edit { putString("current", v) }
+    /** The model being loaded right now. Still there on the next start if the app did not survive it. */
+    var loading: String?
+        get() = p.getString("loading", null)
+        set(v) = p.edit(commit = true) { putString("loading", v) }
     /** GB/s measured during the set-up. */
     var bandwidth: Float
         get() = p.getFloat("bandwidth", 0f)

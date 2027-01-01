@@ -93,7 +93,7 @@ object Catalog {
 
     fun bundled(context: Context) = parse(context.assets.open("models.json").bufferedReader().readText())
 
-    /** The newest list, with every build checked against Hugging Face: what is gone is dropped and sizes are refreshed. */
+    /** The newest list, without the files that are gone from Hugging Face or are no longer the ones the list vouches for. */
     fun fetch(context: Context, free: Boolean, progress: (done: Int, total: Int, name: String) -> Unit): List<Model> {
         val models = runCatching { parse(get(REMOTE)) }.getOrElse { bundled(context) }
         return models.mapIndexedNotNull { i, m ->
@@ -104,9 +104,10 @@ object Catalog {
     }
 
     private fun refresh(b: Variant): Variant? {
-        val blobs = files(b.repo).associateBy { it.name }
-        val files = b.files.mapNotNull { blobs[it.name] }
-        return if (files.isEmpty()) null else Variant(b.repo, files, b.mmproj?.let { blobs[it.name] })
+        val live = files(b.repo).associateBy { it.name }
+        fun same(f: RemoteFile) = live[f.name]?.sha256 == f.sha256
+        val files = b.files.filter(::same)
+        return if (files.isEmpty()) null else Variant(b.repo, files, b.mmproj?.takeIf(::same))
     }
 
     fun files(repo: String): List<RemoteFile> {

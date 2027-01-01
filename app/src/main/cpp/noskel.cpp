@@ -305,10 +305,9 @@ JNIEXPORT void JNICALL Java_app_noskel_Native_init(JNIEnv * env, jobject, jstrin
     LOGI("%s", llama_print_system_info());
 }
 
-// Returns null when the model is ready, or the reason it is not.
-JNIEXPORT jstring JNICALL Java_app_noskel_Native_load(JNIEnv * env, jobject, jstring path, jstring mmproj, jint n_ctx, jint threads,
-                                                      jlong cores, jobject progress) {
-    std::lock_guard<std::mutex> hold(lock);
+}  // extern "C"
+
+static jstring load(JNIEnv * env, jstring path, jstring mmproj, jint n_ctx, jint threads, jlong cores, jobject progress) {
     unload();
     e.fast = cores;
     stop   = false;
@@ -366,6 +365,24 @@ JNIEXPORT jstring JNICALL Java_app_noskel_Native_load(JNIEnv * env, jobject, jst
     return nullptr;
 }
 
+extern "C" {
+
+// Returns null when the model is ready, or the reason it is not. Model files come from strangers: a broken one must not
+// take the app down with it.
+JNIEXPORT jstring JNICALL Java_app_noskel_Native_load(JNIEnv * env, jobject, jstring path, jstring mmproj, jint n_ctx, jint threads,
+                                                      jlong cores, jobject progress) {
+    std::lock_guard<std::mutex> hold(lock);
+    try {
+        return load(env, path, mmproj, n_ctx, threads, cores, progress);
+    } catch (const std::exception & x) {
+        LOGE("load: %s", x.what());
+    } catch (...) {
+        LOGE("load: unknown error");
+    }
+    unload();
+    return env->NewStringUTF("model");
+}
+
 JNIEXPORT void JNICALL Java_app_noskel_Native_unload(JNIEnv *, jobject) {
     stop = true;
     std::lock_guard<std::mutex> hold(lock);
@@ -385,7 +402,7 @@ JNIEXPORT jfloatArray JNICALL Java_app_noskel_Native_bench(JNIEnv * env, jobject
     std::lock_guard<std::mutex> hold(lock);
     float                       out[2] = {0, 0};
     stop                               = false;
-    if (e.ctx) {
+    if (e.ctx) try {
         forget();
         settle();
         const auto   token = llama_vocab_bos(llama_model_get_vocab(e.model)) >= 0 ? llama_vocab_bos(llama_model_get_vocab(e.model)) : 1;
@@ -406,6 +423,9 @@ JNIEXPORT jfloatArray JNICALL Java_app_noskel_Native_bench(JNIEnv * env, jobject
             }
             out[1] = n / seconds(t);
         }
+        forget();
+    } catch (const std::exception & x) {
+        LOGE("bench: %s", x.what());
         forget();
     }
     auto a = env->NewFloatArray(2);

@@ -362,6 +362,7 @@ fun Bar(fraction: Float) = Box(Modifier.fillMaxWidth().height(8.dp).clip(CircleS
 @Composable
 fun trouble(code: String) = stringResource(when (code) {
     "low" -> R.string.trouble_low
+    "crashed" -> R.string.trouble_crashed
     "memory" -> R.string.trouble_memory
     "long" -> R.string.trouble_long
     "image" -> R.string.trouble_image
