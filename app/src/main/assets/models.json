@@ -1,0 +1,580 @@
+{
+ "version": 1,
+ "models": [
+  {
+   "id": "qwen3.5-0.8b",
+   "name": "Qwen3.5 0.8B",
+   "maker": "Alibaba",
+   "total": 0.8,
+   "active": 0.8,
+   "thinking": "toggle",
+   "languages": [],
+   "license": "Apache 2.0",
+   "lookup": false,
+   "scores": {
+    "chat": 38,
+    "prose": 30,
+    "code": 28,
+    "math": 34,
+    "agents": 30,
+    "languages": 42,
+    "vision": 45
+   },
+   "standard": {
+    "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+    "files": [
+     {
+      "file": "Qwen3.5-0.8B-Q8_0.gguf",
+      "bytes": 811843840,
+      "sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c"
+     },
+     {
+      "file": "Qwen3.5-0.8B-Q4_0.gguf",
+      "bytes": 507154688,
+      "sha256": "444406ddd926550c724ec18d5120a9d40ded44908a063b0e66e9a7e5464c652c"
+     }
+    ],
+    "mmproj": {
+     "file": "mmproj-F16.gguf",
+     "bytes": 204987232,
+     "sha256": "56e4c6cfe73b0c82e3e82bc518d7591997e61d81f723fc41a586f4fa69ea2453"
+    }
+   },
+   "abliterated": {
+    "repo": "mradermacher/Huihui-Qwen3.5-0.8B-abliterated-GGUF",
+    "files": [
+     {
+      "file": "Huihui-Qwen3.5-0.8B-abliterated.Q8_0.gguf",
+      "bytes": 811844064,
+      "sha256": "54e2a3903cbd0ff264b770f29ac59c1fc547d2865db2b42e4e3ef36700767946"
+     },
+     {
+      "file": "Huihui-Qwen3.5-0.8B-abliterated.Q4_K_M.gguf",
+      "bytes": 527503840,
+      "sha256": "411e0f945a5d57c63f33bcb5bfa4d5c2711d1ce28cb7635201ac0c311a7dfdf0"
+     }
+    ],
+    "mmproj": {
+     "file": "Huihui-Qwen3.5-0.8B-abliterated.mmproj-Q8_0.gguf",
+     "bytes": 115923744,
+     "sha256": "3c733bd5daf8dd176b127221b152686155397ebb97ad1c80c4135244a1f797f1"
+    }
+   }
+  },
+  {
+   "id": "qwen3.5-2b",
+   "name": "Qwen3.5 2B",
+   "maker": "Alibaba",
+   "total": 2.0,
+   "active": 2.0,
+   "thinking": "toggle",
+   "languages": [],
+   "license": "Apache 2.0",
+   "lookup": false,
+   "scores": {
+    "chat": 54,
+    "prose": 46,
+    "code": 44,
+    "math": 55,
+    "agents": 48,
+    "languages": 58,
+    "vision": 62
+   },
+   "standard": {
+    "repo": "unsloth/Qwen3.5-2B-GGUF",
+    "files": [
+     {
+      "file": "Qwen3.5-2B-Q4_0.gguf",
+      "bytes": 1214873856,
+      "sha256": "cd70221bebaee0503e0f6717e174250cd7825aa88438b3aabec9ad55731d9bb1"
+     },
+     {
+      "file": "Qwen3.5-2B-Q8_0.gguf",
+      "bytes": 2012012800,
+      "sha256": "1b04acba824817554f4ce23639bc8495ff70453b8fcb047900c731521021f2c1"
+     }
+    ],
+    "mmproj": {
+     "file": "mmproj-F16.gguf",
+     "bytes": 668227264,
+     "sha256": "7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7"
+    }
+   },
+   "abliterated": {
+    "repo": "mradermacher/Huihui-Qwen3.5-2B-abliterated-GGUF",
+    "files": [
+     {
+      "file": "Huihui-Qwen3.5-2B-abliterated.Q4_K_M.gguf",
+      "bytes": 1270809024,
+      "sha256": "aa25eea787afe56a097268f7ed3460cb623e1901d2e89cd2b654cabb42f80636"
+     },
+     {
+      "file": "Huihui-Qwen3.5-2B-abliterated.Q8_0.gguf",
+      "bytes": 2012012992,
+      "sha256": "fb724dfeb9c268e4752b944d35213e959b525cab39db021cc2bdf439901d4deb"
+     }
+    ],
+    "mmproj": {
+     "file": "Huihui-Qwen3.5-2B-abliterated.mmproj-Q8_0.gguf",
+     "bytes": 364664448,
+     "sha256": "d5ca558662f6eb46201c08c567ecac6c5b5628cacd6182413ed12342441bf7d6"
+    }
+   }
+  },
+  {
+   "id": "qwen3.5-4b",
+   "name": "Qwen3.5 4B",
+   "maker": "Alibaba",
+   "total": 4.0,
+   "active": 4.0,
+   "thinking": "toggle",
+   "languages": [],
+   "license": "Apache 2.0",
+   "lookup": false,
+   "scores": {
+    "chat": 68,
+    "prose": 58,
+    "code": 64,
+    "math": 76,
+    "agents": 74,
+    "languages": 72,
+    "vision": 80
+   },
+   "standard": {
+    "repo": "unsloth/Qwen3.5-4B-GGUF",
+    "files": [
+     {
+      "file": "Qwen3.5-4B-Q4_0.gguf",
+      "bytes": 2583221408,
+      "sha256": "298fcb5fe7a77ccc79745ae24751560c5ac56874caff4bb39b1f2055bd72b8bb"
+     },
+     {
+      "file": "Qwen3.5-4B-Q4_K_M.gguf",
+      "bytes": 2740937888,
+      "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+     }
+    ],
+    "mmproj": {
+     "file": "mmproj-F16.gguf",
+     "bytes": 672423616,
+     "sha256": "cd88edcf8d031894960bb0c9c5b9b7e1fea6ebee02b9f7ce925a00d12891f864"
+    }
+   },
+   "abliterated": {
+    "repo": "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
+    "files": [
+     {
+      "file": "Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+      "bytes": 2707514688,
+      "sha256": "423f10b6ec2d99c3378143d7cd3b80eb4887b3ed92103103ac59173b404f4f7c"
+     }
+    ],
+    "mmproj": {
+     "file": "Huihui-Qwen3.5-4B-abliterated.mmproj-Q8_0.gguf",
+     "bytes": 366894720,
+     "sha256": "650e2af8754b8b10e21debdbaf352cab43cd2435ec8ed56b893b9b581ae4a95c"
+    }
+   }
+  },
+  {
+   "id": "qwen3.5-9b",
+   "name": "Qwen3.5 9B",
+   "maker": "Alibaba",
+   "total": 9.0,
+   "active": 9.0,
+   "thinking": "toggle",
+   "languages": [],
+   "license": "Apache 2.0",
+   "lookup": false,
+   "scores": {
+    "chat": 78,
+    "prose": 68,
+    "code": 74,
+    "math": 84,
+    "agents": 80,
+    "languages": 79,
+    "vision": 86
+   },
+   "standard": {
+    "repo": "unsloth/Qwen3.5-9B-GGUF",
+    "files": [
+     {
+      "file": "Qwen3.5-9B-Q4_0.gguf",
+      "bytes": 5379417312,
+      "sha256": "17670346b4260ddcb0173965145155885024f3c9a4a24389a3370751edbcde24"
+     },
+     {
+      "file": "Qwen3.5-9B-Q4_K_M.gguf",
+      "bytes": 5680522464,
+      "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+     }
+    ],
+    "mmproj": {
+     "file": "mmproj-F16.gguf",
+     "bytes": 918166080,
+     "sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f"
+    }
+   },
+   "abliterated": {
+    "repo": "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF",
+    "files": [
+     {
+      "file": "Huihui-Qwen3.5-9B-abliterated.Q4_K_M.gguf",
+      "bytes": 5627045248,
+      "sha256": "ea1858ef4dc4b648b8dbb44612962a0333e945060dd0545ac0f28d7c4416e4b3"
+     }
+    ],
+    "mmproj": {
+     "file": "Huihui-Qwen3.5-9B-abliterated.mmproj-Q8_0.gguf",
+     "bytes": 624229760,
+     "sha256": "cf54897b6bbfa89c809fdc2b8236e0977bed70760b39ee8f11d87296e1d0e046"
+    }
+   }
+  },
+  {
+   "id": "gemma-4-e2b",
+   "name": "Gemma 4 E2B",
+   "maker": "Google",
+   "total": 5.1,
+   "active": 2.3,
+   "thinking": "toggle",
+   "languages": [],
+   "license": "Apache 2.0",
+   "lookup": true,
+   "scores": {
+    "chat": 64,
+    "prose": 66,
+    "code": 48,
+    "math": 56,
+    "agents": 55,
+    "languages": 74,
+    "vision": 60
+   },
+   "standard": {
+    "repo": "unsloth/gemma-4-E2B-it-GGUF",
+    "files": [
+     {
+      "file": "gemma-4-E2B-it-Q4_0.gguf",
+      "bytes": 3041378400,
+      "sha256": "31d3a3c630d4e71a7416498c42660dd3805066948acaec76a47e1ffac7010132"
+     },
+     {
+      "file": "gemma-4-E2B-it-Q4_K_M.gguf",
+      "bytes": 3106738272,
+      "sha256": "740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8"
+     }
+    ],
+    "mmproj": {
+     "file": "mmproj-F16.gguf",
+     "bytes": 985654080,
+     "sha256": "140be8d7849741f88c50757d529b84373ee8e27052cc2236855b537f4a8215fa"
+    }
+   },
+   "abliterated": {
+    "repo": "llmfan46/gemma-4-E2B-it-ultra-uncensored-heretic-GGUF",
+    "files": [
+     {
+      "file": "gemma-4-E2B-it-ultra-uncensored-heretic-Q4_K_M.gguf",
+      "bytes": 3427879136,
+      "sha256": "b458a896b652de933a587a660c21a4b2516f936934db328ae44bbad7a4518ac5"
+     }
+    ],
+    "mmproj": {
+     "file": "gemma-4-E2B-it-mmproj-BF16.gguf",
+     "bytes": 986833408,
+     "sha256": "d460bb51ce5115232a723a7366694c8ee70d8aa8f60159d182a1da0777d10db3"
+    }
+   }
+  },
+  {
+   "id": "gemma-4-e4b",
+   "name": "Gemma 4 E4B",
+   "maker": "Google",
+   "total": 8.0,
+   "active": 4.5,
+   "thinking": "toggle",
+   "languages": [],
+   "license": "Apache 2.0",
+   "lookup": true,
+   "scores": {
+    "chat": 74,
+    "prose": 76,
+    "code": 60,
+    "math": 68,
+    "agents": 66,
+    "languages": 82,
+    "vision": 70
+   },
+   "standard": {
+    "repo": "unsloth/gemma-4-E4B-it-GGUF",
+    "files": [
+     {
+      "file": "gemma-4-E4B-it-Q4_0.gguf",
+      "bytes": 4836002944,
+      "sha256": "4a403d2e4d80281063e4f517b1c061ded8476b4011a4fc2ba7dbff707075547e"
+     },
+     {
+      "file": "gemma-4-E4B-it-Q4_K_M.gguf",
+      "bytes": 4977171584,
+      "sha256": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87"
+     }
+    ],
+    "mmproj": {
+     "file": "mmproj-F16.gguf",
+     "bytes": 990372672,
+     "sha256": "ddf46c21d7078e95338cfc22306b19b276a29a5ad089023449dd54d4b6170a51"
+    }
+   },
+   "abliterated": {
+    "repo": "llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
+    "files": [
+     {
+      "file": "gemma-4-E4B-it-ultra-uncensored-heretic-Q4_K_M.gguf",
+      "bytes": 5335289696,
+      "sha256": "f9dbbe3bdf396f65aec4e801516a1b868a510d96225417a8aa06763e3c5b97dc"
+     }
+    ],
+    "mmproj": {
+     "file": "gemma-4-E4B-it-mmproj-BF16.gguf",
+     "bytes": 991552000,
+     "sha256": "ffa64aebf7144bbadd5a1e143b77794d88e76a81cc0168d91de0770eb49e88e0"
+    }
+   }
+  },
+  {
+   "id": "gemma-4-26b-a4b",
+   "name": "Gemma 4 26B A4B",
+   "maker": "Google",
+   "total": 25.2,
+   "active": 3.8,
+   "thinking": "toggle",
+   "languages": [],
+   "license": "Apache 2.0",
+   "lookup": false,
+   "scores": {
+    "chat": 88,
+    "prose": 86,
+    "code": 82,
+    "math": 88,
+    "agents": 84,
+    "languages": 90,
+    "vision": 84
+   },
+   "standard": {
+    "repo": "unsloth/gemma-4-26B-A4B-it-GGUF",
+    "files": [
+     {
+      "file": "gemma-4-26B-A4B-it-UD-IQ4_XS.gguf",
+      "bytes": 13597177568,
+      "sha256": "babd1e389d386352f71600765d37390f7dc993fbfad6725caccf996ffe34aecf"
+     }
+    ],
+    "mmproj": {
+     "file": "mmproj-F16.gguf",
+     "bytes": 1193058784,
+     "sha256": "418a6d8723067cd712235facbbc5cba6c8fbbd413fc1292d2aace5a027d5a42f"
+    }
+   },
+   "abliterated": {
+    "repo": "mradermacher/gemma-4-26B-A4B-it-heretic-GGUF",
+    "files": [
+     {
+      "file": "gemma-4-26B-A4B-it-heretic.IQ4_XS.gguf",
+      "bytes": 14063804576,
+      "sha256": "dfdcc0ee2dd1035681326a09c86648d3493928d1d208c645bad82a31a581fcec"
+     }
+    ],
+    "mmproj": null
+   }
+  },
+  {
+   "id": "ministral-3-3b",
+   "name": "Ministral 3 3B",
+   "maker": "Mistral",
+   "total": 3.4,
+   "active": 3.4,
+   "thinking": "none",
+   "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "pt",
+    "nl",
+    "zh",
+    "ja",
+    "ko",
+    "ar"
+   ],
+   "license": "Apache 2.0",
+   "lookup": false,
+   "scores": {
+    "chat": 58,
+    "prose": 56,
+    "code": 50,
+    "math": 52,
+    "agents": 54,
+    "languages": 66,
+    "vision": 56
+   },
+   "standard": {
+    "repo": "unsloth/Ministral-3-3B-Instruct-2512-GGUF",
+    "files": [
+     {
+      "file": "Ministral-3-3B-Instruct-2512-Q4_0.gguf",
+      "bytes": 2046375200,
+      "sha256": "bd1eef40a7fdb1ba9728ec977bd4aab40fb76993d6ec37377fd6522703dc88a5"
+     },
+     {
+      "file": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+      "bytes": 2146497824,
+      "sha256": "fd46fc371ff0509bfa8657ac956b7de8534d7d9baaa4947975c0648c3aa397f4"
+     }
+    ],
+    "mmproj": {
+     "file": "mmproj-F16.gguf",
+     "bytes": 840296608,
+     "sha256": "5ddb0f568242657aa527c6dadafd5d0fd55438d68d7b40830dc502b8d7231b88"
+    }
+   },
+   "abliterated": {
+    "repo": "Abiray/Huihui-Ministral-3B-Instruct-2512-abliterated-GGUF",
+    "files": [
+     {
+      "file": "Huihui-Ministral-3B-Abliterated-Q4_K_M.gguf",
+      "bytes": 2146497824,
+      "sha256": "00331124445444adc7f145135ee196502364c46d873fe02d19bd6f1d3f768751"
+     }
+    ],
+    "mmproj": null
+   }
+  },
+  {
+   "id": "ministral-3-8b",
+   "name": "Ministral 3 8B",
+   "maker": "Mistral",
+   "total": 8.5,
+   "active": 8.5,
+   "thinking": "none",
+   "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "pt",
+    "nl",
+    "zh",
+    "ja",
+    "ko",
+    "ar"
+   ],
+   "license": "Apache 2.0",
+   "lookup": false,
+   "scores": {
+    "chat": 72,
+    "prose": 72,
+    "code": 64,
+    "math": 64,
+    "agents": 68,
+    "languages": 78,
+    "vision": 68
+   },
+   "standard": {
+    "repo": "unsloth/Ministral-3-8B-Instruct-2512-GGUF",
+    "files": [
+     {
+      "file": "Ministral-3-8B-Instruct-2512-Q4_0.gguf",
+      "bytes": 4937324064,
+      "sha256": "29b48ba6cfbeae1f15485b6e8e76205647c2b334e305b5723bd91571c6ec6b59"
+     },
+     {
+      "file": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "bytes": 5198386720,
+      "sha256": "5dbc3647eb563b9f8d3c70ec3d906cce84b86bb35c5e0b8a36e7df3937ab7174"
+     }
+    ],
+    "mmproj": {
+     "file": "mmproj-F16.gguf",
+     "bytes": 857077920,
+     "sha256": "35f84351450a8935b4bb8f683c123f9a4949699baaf9e206db7816cd7b78f74d"
+    }
+   },
+   "abliterated": {
+    "repo": "mradermacher/Ministral-3-8B-Instruct-2512-BF16-abliterated-GGUF",
+    "files": [
+     {
+      "file": "Ministral-3-8B-Instruct-2512-BF16-abliterated.Q4_K_M.gguf",
+      "bytes": 5198387680,
+      "sha256": "be5068ea6a5f25a1ec62020d24eafff994b9e75cf893406c375dd1f151a49c3e"
+     }
+    ],
+    "mmproj": {
+     "file": "Ministral-3-8B-Instruct-2512-BF16-abliterated.mmproj-Q8_0.gguf",
+     "bytes": 469506720,
+     "sha256": "e9b845257288e990004fbf3ae910437241c4676a36570d8e9825031ec0c1e3a6"
+    }
+   }
+  },
+  {
+   "id": "lfm2.5-24b-a2b",
+   "name": "LFM2.5 24B A2B",
+   "maker": "Liquid AI",
+   "total": 24,
+   "active": 2.0,
+   "thinking": "always",
+   "languages": [
+    "en",
+    "ar",
+    "zh",
+    "fr",
+    "de",
+    "ja",
+    "ko",
+    "es",
+    "pt",
+    "it",
+    "vi",
+    "th",
+    "id",
+    "hi",
+    "ru",
+    "pl"
+   ],
+   "license": "LFM 1.0",
+   "lookup": false,
+   "scores": {
+    "chat": 80,
+    "prose": 66,
+    "code": 78,
+    "math": 84,
+    "agents": 88,
+    "languages": 72,
+    "vision": 0
+   },
+   "standard": {
+    "repo": "unsloth/LFM2.5-24B-A2B-GGUF",
+    "files": [
+     {
+      "file": "LFM2.5-24B-A2B-UD-Q4_K_XL.gguf",
+      "bytes": 14876901632,
+      "sha256": "a235d23638cc5549cb1ff61da7522c8a7e97f056f27093462a1e56f35aba91d8"
+     }
+    ],
+    "mmproj": null
+   },
+   "abliterated": {
+    "repo": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+    "files": [
+     {
+      "file": "LFM2.5-24B-A2B-Uncensored-AD-Q4_K_M.gguf",
+      "bytes": 15359771360,
+      "sha256": "17a5de7f9718d8f6133ef08579d35845dd69bb51f329204ead0fc0ee97a75a41"
+     }
+    ],
+    "mmproj": null
+   }
+  }
+ ]
+}
